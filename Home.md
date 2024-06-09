@@ -1,1 +1,1 @@
-Welcome to the Chat-entre-ado wiki!
+Bienvenue sur chat ado !
